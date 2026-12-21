@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fwork\u002F[angle]","\u002Fwork\u002Ffield-notes\u002Ffactory-chains\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
